@@ -4,7 +4,20 @@ Try a difficult newsletter or folded brochure first. This free Windows script op
 
 ## Run locally
 
-Install LibreOffice and Python 3.10 or later. Save `check_pub.py`, open PowerShell in that folder and run
+[Download the free trial ZIP](https://github.com/zxc5026779-svg/pub-migration-check/archive/refs/heads/main.zip), extract it and open PowerShell beside `check_pub.py`. Install LibreOffice if needed. The dependency download needs internet access. Conversion runs locally.
+
+**Windows with LibreOffice 26.8.3** can use its bundled Python. For the default installation, run these commands in a fresh PowerShell window. Replace the last two paths with your input file and a new output folder.
+
+```powershell
+$office = "$env:ProgramFiles\LibreOffice\program"
+& "$office\python.exe" -m pip install --only-binary=:all: --target .\pub-deps pypdfium2==5.14.0
+$env:PYTHONPATH = (Resolve-Path .\pub-deps).Path
+& "$office\python.exe" .\check_pub.py "C:\Archive\Newsletter.pub" "C:\Review\First"
+```
+
+Close that window when done. The dependency stays in `pub-deps` for future runs. Skip the install line next time.
+
+**Already have Python 3.10 or later?** Use this shorter route instead.
 
 ```powershell
 py -m pip install pypdfium2
