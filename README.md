@@ -29,4 +29,14 @@ The report counts missing word occurrences regardless of order. At 72 dpi it fla
 
 ## Moving a whole folder?
 
-We are testing demand for a $29 one-time folder edition that preserves subfolders and combines the review list. No payment is being collected. If interested, [open an issue](https://github.com/zxc5026779-svg/pub-migration-check/issues/new) with an approximate file count, the output format you need and whether that price works. Please keep files, screenshots, customer names and private paths off the public issue tracker.
+We are testing demand for a $29 one-time folder edition. It preserves subfolders, combines the review list and tries to correct line spacing. The script in this repository produces the unadjusted draft.
+
+On the same seven pages, the folder prototype reduced the mean share of changed pixels from **20.01% to 15.30%**. The word check found no additional omissions. All seven pages still needed review. These are local comparisons with the LibreOffice import.
+
+| Sample | Changed pixels per page, free script | Folder prototype |
+|---|---|---|
+| Flyer | 9.59% | 6.03% |
+| Brochure | 20.99%, 19.53% | 18.21%, 12.79% |
+| Newsletter | 10.41%, 33.49%, 18.32%, 27.73% | 6.84%, 27.45%, 13.00%, 22.80% |
+
+Would this save you time? [Share your file count, preferred output and whether $29 works](https://github.com/zxc5026779-svg/pub-migration-check/issues/new?title=Folder%20edition%20feedback&body=Approximate%20file%20count%3A%20%0APreferred%20output%3A%20%0AWould%20%2429%20work%3F%20%0AMain%20concern%3A%20). No payment is being collected. Please keep files, screenshots, customer names and private paths off the public issue tracker.
