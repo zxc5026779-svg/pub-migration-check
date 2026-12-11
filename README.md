@@ -36,7 +36,7 @@ Start with `review.csv`. Compare `reference.pdf` and `converted.pdf` on the flag
 | Brochure | 2 | 2 | 2 |
 | Newsletter | 4 | 4 | 4 |
 
-The comparison found no missing word occurrences against the LibreOffice import. Between 9.59% and 33.49% of pixels differed per page. Native Publisher and PowerPoint rendering remain unverified. Tested with LibreOffice 26.8.3 and pypdfium2 5.14.0. Developed with assistance from OpenAI Codex.
+The comparison found no missing word occurrences against the LibreOffice import. Between 9.59% and 33.49% of pixels differed per page. These three comparisons used LibreOffice for both renders. Tested with LibreOffice 26.8.3 and pypdfium2 5.14.0. Developed with assistance from OpenAI Codex.
 
 The report counts missing word occurrences regardless of order. At 72 dpi it flags a page when at least 2% of grayscale pixels differ by more than 32 levels. Even a small change can affect a printed document. A text run indicates a fragment of editable slide text.
 
@@ -48,8 +48,14 @@ On the same seven pages, the folder prototype reduced the mean share of changed 
 
 | Sample | Changed pixels per page, free script | Folder prototype |
 |---|---|---|
-| Flyer | 9.59% | 6.03% |
+| Flyer | 9.59% | 6.00% |
 | Brochure | 20.99%, 19.53% | 18.21%, 12.79% |
 | Newsletter | 10.41%, 33.49%, 18.32%, 27.73% | 6.84%, 27.45%, 13.00%, 22.80% |
+
+### One flyer with a PDF from Publisher 2007
+
+A public transit template included the original one-page PDF alongside the PUB. The free script flagged four word fragments and an 18.86% pixel difference. The four fragments belonged to two words split differently during extraction. The PDF text layer contained all eight prices. In the rendered preview, the bottom fares were hidden below the fare box.
+
+The folder prototype recovered two fill colors and the fare column's right alignment. All eight prices were visible in its LibreOffice preview, with a 13.09% pixel difference from the original. The title, line breaks and timetable shading still needed review. PowerPoint itself has yet to be tested.
 
 Would this save you time? [Share your file count, preferred output and whether $29 works](https://github.com/zxc5026779-svg/pub-migration-check/issues/new?title=Folder%20edition%20feedback&body=Approximate%20file%20count%3A%20%0APreferred%20output%3A%20%0AWould%20%2429%20work%3F%20%0AMain%20concern%3A%20). No payment is being collected. Please keep files, screenshots, customer names and private paths off the public issue tracker.
