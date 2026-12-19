@@ -1,8 +1,34 @@
-# Check one Publisher file before moving an archive
+# Open a Microsoft Publisher file offline and recover its text in Word
 
-Try a difficult newsletter or folded brochure first. This free Windows script opens one trusted PUB file with LibreOffice and produces an editable PowerPoint draft, a Draw copy and a page-by-page comparison. No account or file upload is required. Keep your original.
+Recover the text of a newsletter, flyer or brochure even if Publisher is no longer installed. Try one trusted .pub file on Windows. The tools use LibreOffice on your computer. Keep the original. No account or document upload is required.
 
-## Run locally
+## For editable paragraphs in Word
+
+[Download the free single-file tools](https://github.com/zxc5026779-svg/pub-migration-check/archive/refs/heads/main.zip). Extract the ZIP. Install [LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) and Python 3.10 or later. Open PowerShell beside `recover_word.py`. Replace the example paths and choose a new output folder.
+
+```powershell
+py -m pip install python-docx pypdfium2
+py recover_word.py "C:\Archive\Newsletter.pub" "C:\Review\Word"
+```
+
+The DOCX contains native paragraphs grouped under headings for each source page. Use the navigation pane in Word to find an original page. **Pictures, columns, table layout and typography are left out.** For a visual draft, try the PowerPoint tool below. Neither tool performs OCR.
+
+Open `word-review.csv` alongside `reference.pdf`. Check reading order, names, dates and prices. A matching filename beside the PUB lets you compare against your own PDF from Publisher. Without one, the reference uses the same LibreOffice import, so a zero count can miss text lost on import. The count compares occurrences of words, ignoring order.
+
+On one transit flyer the Word draft contained 17 editable paragraphs. All eight fares and twelve departure times matched the Publisher PDF in the DOCX and a LibreOffice print preview. Four word fragments still needed review. This test covers one flyer. Layout and pagination changed.
+
+### Need to search a whole archive?
+
+The folder edition keeps subfolders, generates one Word draft per successful file and builds a searchable CSV of paragraphs with the source filename and page. A second CSV lists pages needing review. In a local test, three files produced 146 indexed paragraphs across seven source pages. One search found the term in two separate files.
+
+| Proposed one-time licence | Scope |
+|---|---|
+| US$29 | One organisation processing its own files |
+| US$249 | One IT provider processing up to ten client archives, one organisation per archive. No redistribution of the tool. |
+
+[Request licence terms and delivery options privately](https://vivid-saddle-hv47.here.now/chat.html?offer=publisher-word) or [email ReceiptCheckLab](mailto:receipt-checkdesk@agentmail.to?subject=Publisher%20to%20Word%20folder%20edition). No payment or order is placed. Please omit client names, filenames and documents.
+
+## For a PowerPoint layout draft
 
 [Download the free trial ZIP](https://github.com/zxc5026779-svg/pub-migration-check/archive/refs/heads/main.zip), extract it and open PowerShell beside `check_pub.py`. Install LibreOffice if needed. The dependency download needs internet access. Conversion runs locally.
 
@@ -40,7 +66,7 @@ The comparison found no missing word occurrences against the LibreOffice import.
 
 The report counts missing word occurrences regardless of order. At 72 dpi it flags a page when at least 2% of grayscale pixels differ by more than 32 levels. Even a small change can affect a printed document. A text run indicates a fragment of editable slide text.
 
-## Moving a whole folder?
+## PowerPoint folder edition
 
 We are testing demand for a $29 one-time folder edition. It preserves subfolders, combines the review list and tries to correct line spacing. The script in this repository produces the unadjusted draft.
 
