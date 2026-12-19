@@ -2,6 +2,8 @@
 
 Recover the text of a newsletter, flyer or brochure even if Publisher is no longer installed. Try one trusted .pub file on Windows. The tools use LibreOffice on your computer. Keep the original. No account or document upload is required.
 
+**Already exported a folder?** [Check for missing, empty or older PDF and Word copies in your browser](https://vivid-saddle-hv47.here.now/pub-audit.html). Select the original folder and, if different, the matching export folder. Save the CSV checklist locally. The check compares relative paths, file sizes and dates. Open paired files to verify their contents.
+
 ## For editable paragraphs in Word
 
 [Download the free single-file tools](https://github.com/zxc5026779-svg/pub-migration-check/archive/refs/heads/main.zip). Extract the ZIP. Install [LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) and Python 3.10 or later. Open PowerShell beside `recover_word.py`. Replace the example paths and choose a new output folder.
