@@ -2,6 +2,8 @@
 
 Recover the text of a newsletter, flyer or brochure even if Publisher is no longer installed. Try one trusted .pub file on Windows. The tools use LibreOffice on your computer. Keep the original. No account or document upload is required.
 
+**Just looking for a name or date?** [Read one .pub file as plain text in your browser](https://vivid-saddle-hv47.here.now/pub-text.html). No installation needed. Choose a trusted Microsoft Publisher file up to 32 MiB. You can save the page and use it offline. This preview reads a supported Quill text stream directly. It can include hidden text, miss content or change reading order. Compare with your original before sharing. For an editable Word file with source page headings, use the Windows tool below.
+
 **Already exported a folder?** [Check for missing, empty or older PDF and Word copies in your browser](https://vivid-saddle-hv47.here.now/pub-audit.html). Select the original folder and, if different, the matching export folder. Save the CSV checklist locally. The check compares relative paths, file sizes and dates. Open paired files to verify their contents.
 
 ## For editable paragraphs in Word
