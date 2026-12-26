@@ -25,12 +25,12 @@ On one transit flyer the Word draft contained 17 editable paragraphs. All eight 
 
 The folder edition keeps subfolders, generates one Word draft per successful file and builds a searchable CSV of paragraphs with the source filename and page. A second CSV lists pages needing review. In a local test, three files produced 146 indexed paragraphs across seven source pages. One search found the term in two separate files.
 
-| Proposed one-time licence | Scope |
+| One-time licence | Scope |
 |---|---|
-| US$29 | One organisation processing its own files |
-| US$249 | One IT provider processing up to ten client archives, one organisation per archive. No redistribution of the tool. |
+| [Ask about US$29](https://vivid-saddle-hv47.here.now/chat.html?offer=publisher-word) | One organisation processing its own files. Enquiries only. |
+| [Buy IT provider licence · US$249](https://zxc2015.pocketsflow.com/6b2f2e3ebb479b837e58f20f?utm_source=pub_github) | One IT provider using the December 2026 version for up to ten client archives in total, one organisation per archive. Process each separately. Share each client’s drafts and reports with that client. Do not redistribute the software. |
 
-[Request licence terms and delivery options privately](https://vivid-saddle-hv47.here.now/chat.html?offer=publisher-word) or [email ReceiptCheckLab](mailto:receipt-checkdesk@agentmail.to?subject=Publisher%20to%20Word%20folder%20edition). No payment or order is placed. Please omit client names, filenames and documents.
+The US$249 link opens Pocketsflow checkout for the Windows scripts. Use trusted files only. Recovery can miss text and change reading order. There is no OCR or layout recovery. For questions, [email ReceiptCheckLab](mailto:receipt-checkdesk@agentmail.to?subject=Publisher%20to%20Word%20folder%20edition). Please omit client names, filenames and documents.
 
 ## For a PowerPoint layout draft
 
